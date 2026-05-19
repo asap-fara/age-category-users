@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+phik
+scikit-learn
+scipy
+joblib
+
